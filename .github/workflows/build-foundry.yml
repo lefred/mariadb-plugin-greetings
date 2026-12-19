@@ -21,9 +21,10 @@ jobs:
         11.4
         11.8
         12.3
-        77897
-        77899
+        13.1
+        13.2
       #test_suites: greeting
       almalinux_version: "10"
       allow_partial_release: true
       package_formats: tgz
+      portable_tgz: true
